@@ -5,7 +5,7 @@
       "name": "tanstack-solid-monorepo",
       "devDependencies": {
         "turbo": "^2.5.0",
-        "typescript": "^5.8.3",
+        "typescript": "^6.0.2",
       },
     },
     "apps/admin": {
@@ -21,7 +21,7 @@
         "@types/node": "^22.15.24",
         "nitro": "^3.0.0-beta.18",
         "tailwindcss": "^4.1.12",
-        "typescript": "^5.8.3",
+        "typescript": "catalog:",
         "vite": "^7.1.11",
         "vite-plugin-solid": "^2.11.8",
       },
@@ -39,7 +39,7 @@
         "@types/node": "^22.15.24",
         "nitro": "^3.0.0-beta.18",
         "tailwindcss": "^4.1.12",
-        "typescript": "^5.8.3",
+        "typescript": "catalog:",
         "vite": "^7.1.11",
         "vite-plugin-solid": "^2.11.8",
       },
@@ -52,8 +52,9 @@
         "postgres": "^3.4.7",
       },
       "devDependencies": {
+        "@types/node": "^22.15.24",
         "drizzle-kit": "^0.31.4",
-        "typescript": "^5.8.3",
+        "typescript": "catalog:",
       },
     },
     "packages/ui": {
@@ -63,6 +64,9 @@
         "solid-js": "^1.9.0",
       },
     },
+  },
+  "catalog": {
+    "typescript": "^6.0.2",
   },
   "packages": {
     "@babel/code-frame": ["@babel/code-frame@7.29.0", "", { "dependencies": { "@babel/helper-validator-identifier": "^7.28.5", "js-tokens": "^4.0.0", "picocolors": "^1.1.1" } }, "sha512-9NhCeYjq9+3uxgdtp20LSiJXJvN0FeCtNGpJxuMFZ1Kv3cWUNb6DOhJwUvcVCzKGR66cw4njwM6hrJLqgOwbcw=="],
@@ -609,7 +613,7 @@
 
     "turbo": ["turbo@2.9.3", "", { "optionalDependencies": { "@turbo/darwin-64": "2.9.3", "@turbo/darwin-arm64": "2.9.3", "@turbo/linux-64": "2.9.3", "@turbo/linux-arm64": "2.9.3", "@turbo/windows-64": "2.9.3", "@turbo/windows-arm64": "2.9.3" }, "bin": { "turbo": "bin/turbo" } }, "sha512-J/VUvsGRykPb9R8Kh8dHVBOqioDexLk9BhLCU/ZybRR+HN9UR3cURdazFvNgMDt9zPP8TF6K73Z+tplfmi0PqQ=="],
 
-    "typescript": ["typescript@5.9.3", "", { "bin": { "tsc": "bin/tsc", "tsserver": "bin/tsserver" } }, "sha512-jl1vZzPDinLr9eUt3J/t7V6FgNEw9QjvBPdysz9KfQDD41fQrC2Y4vKQdiaUpFT4bXlb1RHhLpp8wtm6M5TgSw=="],
+    "typescript": ["typescript@6.0.2", "", { "bin": { "tsc": "bin/tsc", "tsserver": "bin/tsserver" } }, "sha512-bGdAIrZ0wiGDo5l8c++HWtbaNCWTS4UTv7RaTH/ThVIgjkveJt83m74bBHMJkuCbslY8ixgLBVZJIOiQlQTjfQ=="],
 
     "ufo": ["ufo@1.6.3", "", {}, "sha512-yDJTmhydvl5lJzBmy/hyOAA0d+aqCBuwl818haVdYCRrWV84o7YyeVm4QlVHStqNrrJSTb6jKuFAVqAFsr+K3Q=="],
 

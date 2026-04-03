@@ -1,10 +1,12 @@
 {
   "extends": "../../tsconfig.json",
   "include": [
-    "**/*.ts",
-    "**/*.tsx"
+    "src/**/*.ts",
+    "src/**/*.tsx"
   ],
   "compilerOptions": {
+    "ignoreDeprecations": "6.0",
+    "skipLibCheck": true,
     "baseUrl": ".",
     "paths": {
       "~/*": [
