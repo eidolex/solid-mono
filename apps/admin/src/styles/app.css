@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+:root {
+  --surface: #020617;
+  --text: #e2e8f0;
+}
+
+body {
+  margin: 0;
+  background:
+    radial-gradient(circle at 10% 15%, rgba(16, 185, 129, 0.2), transparent 45%),
+    radial-gradient(circle at 90% 0%, rgba(20, 184, 166, 0.16), transparent 40%),
+    var(--surface);
+  color: var(--text);
+  font-family: "Geist", "Avenir Next", "Segoe UI", sans-serif;
+}

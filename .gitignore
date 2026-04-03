@@ -1,0 +1,16 @@
+node_modules
+.turbo
+.DS_Store
+
+# TanStack Start / Nitro
+.output
+
+# Generated route trees
+apps/*/src/routeTree.gen.ts
+
+# Env files
+.env
+.env.local
+
+# Drizzle
+packages/db/drizzle
